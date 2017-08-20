@@ -1,15 +1,15 @@
 ## Acceptance Testing with RSpec, Capybara, and Selenium
 
 Technologies used to test the site:
-* [RSpec](http://rspec.info/) - Behaviour Driven Development for Ruby
+* [RSpec] - Behaviour Driven Development for Ruby
 * [Capybara](https://github.com/jnicklas/capybara) - Simulates user interaction
 * [Selenium](http://www.seleniumhq.org/) - Automates browsers
 * [rack-jekyll](https://github.com/adaoraul/rack-jekyll) - Serves the site
 
-Tests are written in RSpec with Capybara as the acceptance test API Selenium automates the browser to run these tests against the site which is served by rack-jekyll.
+Tests are written in [RSpec] with Capybara as the acceptance test API Selenium automates the browser to run these tests against the site which is served by rack-jekyll.
 
 ### RSpec
-[RSpec](http://rspec.info/) is behavior driven development for Ruby. It uses the idea of Test-driven development (TDD). The TDD software development process relies on the repetition of a very short development cycle. The developer writes an initially failing test and then writes code to pass that test.
+[RSpec] is behavior driven development for Ruby. It uses the idea of Test-driven development (TDD). The TDD software development process relies on the repetition of a very short development cycle. The developer writes an initially failing test and then writes code to pass that test.
 
 ### Capybara
 Capybara makes it easy to simulate user interaction with the website. It talks to the Selenium webdriver. 
