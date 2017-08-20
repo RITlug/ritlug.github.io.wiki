@@ -22,3 +22,5 @@ Most popular Ruby applications (such as Ruby on Rails and Sinatra) use the Rack 
 
 References:
 * https://gist.github.com/deanmarano/aeae5cd2d357fec1b06e30ead397d4e3
+
+[RSpec]: http://rspec.info/
